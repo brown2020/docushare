@@ -85,22 +85,22 @@
     "vitest": "^5.1.2"
   },
   "overrides": {
-    "@grpc/grpc-js": "^1.14.6",
+    "@grpc/grpc-js": "^1.14.7",
     "postcss-selector-parser": "^7.1.7",
     "jwks-rsa": {
       "jose": "5.10.0"
     },
     "eslint": {
-      "minimatch": "11.0.4"
+      "minimatch": "11.0.10"
     },
     "@eslint/config-array": {
-      "minimatch": "11.0.4"
+      "minimatch": "11.0.10"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "11.0.4"
+      "minimatch": "11.0.10"
     },
     "@google-cloud/firestore-api": {
-      "glob": "14.0.3",
+      "glob": "14.0.7",
       "gaxios": "7.3.1"
     }
   }
