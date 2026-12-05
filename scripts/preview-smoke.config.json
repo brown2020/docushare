@@ -1,0 +1,16 @@
+{
+  "session": {
+    "path": "/api/auth/session",
+    "body": {
+      "idToken": "{{ID_TOKEN}}"
+    }
+  },
+  "checks": [
+    {
+      "path": "/api/docs"
+    },
+    {
+      "path": "/api/docs/stats"
+    }
+  ]
+}
